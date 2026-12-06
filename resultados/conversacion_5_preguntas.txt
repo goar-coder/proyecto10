@@ -1,0 +1,68 @@
+==============================================================================
+ CHATBOT RAG — Manual del empleado de TechSur Software — 2026-12-06 14:47
+ 5 preguntas: 4 con respuesta en los documentos y 1 sin ella (top-4)
+==============================================================================
+
+[1] Tú: ¿Cuántos días de vacaciones tengo al año y con cuánta antelación tengo que pedirlas?
+    Asistente: Tienes 23 días laborables de vacaciones al año si trabajas a jornada completa. Debes pedirlas con al menos 20 días naturales de antelación, aunque para periodos de un solo día basta con 5 días naturales.
+               
+               Fuente: vacaciones_permisos.md
+    (fragmentos recuperados, umbral de similitud 0.40; búsqueda en BD 6.3 ms)
+      · vacaciones_permisos.md       #0  similitud 0.650  usado
+      · horario_fichaje.md           #0  similitud 0.453  usado
+      · gastos_viajes.pdf            #0  similitud 0.386  descartado
+      · teletrabajo.md               #0  similitud 0.361  descartado
+    ✔ OK
+
+[2] Tú: ¿Cuántos días a la semana puedo teletrabajar y cuánto me paga la empresa por los gastos?
+    Asistente: Si tienes la modalidad híbrida, puedes teletrabajar hasta 3 días por semana. La empresa te paga una compensación de 45 euros al mes para cubrir los gastos de conexión a internet y de electricidad.
+               
+               Fuente: teletrabajo.md
+    (fragmentos recuperados, umbral de similitud 0.40; búsqueda en BD 2.6 ms)
+      · teletrabajo.md               #0  similitud 0.626  usado
+      · horario_fichaje.md           #0  similitud 0.597  usado
+      · gastos_viajes.pdf            #0  similitud 0.589  usado
+      · vacaciones_permisos.md       #0  similitud 0.586  usado
+    ✔ OK
+
+[3] Tú: ¿Cuánto es la dieta diaria en un viaje de trabajo nacional con pernocta?
+    Asistente: La dieta diaria en un viaje de trabajo nacional con pernocta es de 55 euros por día.
+               
+               Fuente: gastos_viajes.pdf
+    (fragmentos recuperados, umbral de similitud 0.40; búsqueda en BD 4.7 ms)
+      · gastos_viajes.pdf            #0  similitud 0.493  usado
+      · vacaciones_permisos.md       #0  similitud 0.412  usado
+      · horario_fichaje.md           #0  similitud 0.374  descartado
+      · teletrabajo.md               #0  similitud 0.336  descartado
+    ✔ OK
+
+[4] Tú: He recibido un correo que parece phishing, ¿qué tengo que hacer?
+    Asistente: Si recibes un correo sospechoso de phishing, no hagas clic en los enlaces ni abras los archivos adjuntos. Usa el botón 'Reportar phishing' del cliente de correo o reenvía el mensaje como adjunto a seguridad@techsur.example. Si ya has hecho clic o introducido tu contraseña, avisa de inmediato a seguridad@techsur.example o llama a la extensión 222 y cambia la contraseña. Después de reportarlo, bórralo.
+               
+               Fuente: seguridad_informatica.pdf
+    (fragmentos recuperados, umbral de similitud 0.40; búsqueda en BD 4.6 ms)
+      · seguridad_informatica.pdf    #0  similitud 0.445  usado
+      · codigo_conducta.md           #0  similitud 0.347  descartado
+      · bienvenida_onboarding.md     #1  similitud 0.311  descartado
+      · teletrabajo.md               #0  similitud 0.287  descartado
+    ✔ OK
+
+[5] Tú: ¿La empresa ofrece plaza de aparcamiento a los empleados en la oficina?
+    Asistente: No tengo esa información.
+    (fragmentos recuperados, umbral de similitud 0.40; búsqueda en BD 4.0 ms)
+      · horario_fichaje.md           #0  similitud 0.448  usado
+      · gastos_viajes.pdf            #0  similitud 0.429  usado
+      · formacion.pdf                #0  similitud 0.424  usado
+      · teletrabajo.md               #0  similitud 0.411  usado
+    ✔ OK
+
+==============================================================================
+ RESUMEN
+==============================================================================
+  [ OK  ] 1. fuente esperada: vacaciones_permisos.md
+  [ OK  ] 2. fuente esperada: teletrabajo.md
+  [ OK  ] 3. fuente esperada: gastos_viajes.pdf
+  [ OK  ] 4. fuente esperada: seguridad_informatica.pdf
+  [ OK  ] 5. fuera de los documentos
+
+✅ Las 5 preguntas se responden correctamente.

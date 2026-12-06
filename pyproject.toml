@@ -1,0 +1,18 @@
+[project]
+name = "proyecto10-chatbot-rag"
+version = "0.1.0"
+description = "Chatbot RAG sobre documentos propios (PostgreSQL + pgvector), con aislamiento por empresa"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "openai>=1.40",
+    "pgvector>=0.3",
+    "psycopg[binary]>=3.2",
+    "pypdf>=7.2.0",
+    "pytest>=8.0",
+    "python-dotenv>=1.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]

@@ -1,0 +1,37 @@
+Contexto: muchas empresas quieren un asistente que responda preguntas sobre su propia documentación: manuales, normativas o preguntas frecuentes. Un modelo general no conoce esos documentos, así que en cada pregunta hay que buscar la información relevante y dársela al modelo. Eso es un RAG.
+
+
+
+Objetivo: construir un chatbot que responda preguntas sobre tus propios documentos.
+
+
+
+Herramientas: Python, un modelo de embeddings, PostgreSQL con pgvector (como en la S9) y un LLM.
+
+
+
+Qué tienes que hacer:
+
+1. Reúne o genera entre 5 y 20 documentos sobre un mismo tema (PDF, web o texto).
+
+2. Extrae el texto, divídelo en fragmentos y guárdalos con sus embeddings en pgvector.
+
+3. Cuando el usuario pregunte, busca los 3–5 fragmentos más parecidos a la pregunta.
+
+4. Pásale al modelo la pregunta y esos fragmentos, con la instrucción de responder solo con esa información.
+
+5. Haz que el chatbot diga de qué documento saca cada respuesta, y que conteste "no tengo esa información" si no la encuentra.
+
+6. Pruébalo con 5 preguntas: 4 cuya respuesta esté en los documentos y 1 que no.
+
+
+
+Entrega: el código y una captura de la conversación con las 5 preguntas.
+
+
+requisitos
+Pipeline de ingestión funcional: chunking, generación de embeddings y almacenamiento
+
+Los documentos recuperados son relevantes para la pregunta formulada
+
+Maneja correctamente los casos sin información disponible
