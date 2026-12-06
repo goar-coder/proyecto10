@@ -55,7 +55,7 @@ Tú: ¿Quién ganó el último mundial de fútbol?
 Asistente: No tengo esa información.
 ```
 
-## Aislamiento entre empresas (heredado del proyecto9)
+## Aislamiento entre empresas (heredado del Proyecto 9: RAG con datos separados por empresa)
 
 Empresas de prueba del proyecto anterior: **Horno Salva** (`horno_salva`), **Clínica Sonrisa** (`clinica_sonrisa`) y **Ruta Norte** (`ruta_norte`), con tres documentos cada una en `data/<empresa>/`.
 
